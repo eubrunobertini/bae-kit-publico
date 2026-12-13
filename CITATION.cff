@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 Bruno Emmanuel Bertini
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# PENDENTE NA PUBLICAÇÃO: após a pré-reserva do DOI no Zenodo, acrescentar
+#   identifiers:
+#     - type: doi
+#       value: "<Version DOI da v1.0.0>"
+#       description: "Version DOI desta versão (o Concept DOI entra como referência secundária)"
+# Não criar arquivo .zenodo.json: o Zenodo o prioriza e ignoraria este CITATION.cff.
+cff-version: 1.2.0
+message: "Se você usar ou replicar este kit, por favor cite-o como indicado abaixo."
+type: software
+title: "BAE — Bertini Agent Ecosystem · Kit Público"
+abstract: "Kit público do BAE (Bertini Agent Ecosystem): o desenho de um sistema aberto de agentes de IA em operação real — arquitetura em blocos, regras do sistema (R1–R10), diagrama textual, laboratório público ao vivo, licenças e manifesto de integridade — para estudo, simulação, crítica e replicação com atribuição."
+authors:
+  - family-names: "Bertini"
+    given-names: "Bruno Emmanuel"
+    affiliation: "Bertini Produções"
+    orcid: "https://orcid.org/0009-0008-2389-7427"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: "CC-BY-SA-4.0"
+keywords:
+  - agentes de IA
+  - sistemas multiagentes
+  - governança de agentes
+  - operação assistida por IA
+  - sistema aberto
